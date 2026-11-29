@@ -4,3 +4,4 @@ python-dotenv
 pandas
 pypdf
 reportlab
+tavily-python
